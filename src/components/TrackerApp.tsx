@@ -351,7 +351,7 @@ export function TrackerApp() {
                                       total={total} onAdd={() => setModal({type: 'patient'})} onEdit={(patient) => setModal({type: 'edit', patient})}
                                       onDelete={handleDelete}/>}
             </div>
-            <footer className="footer"><span>© {new Date().getFullYear()} Doctorcare</span><span className="footer-links"><a href="#privacy"
+            <footer className="footer"><span>© {new Date().getFullYear()} DoctorTracker</span><span className="footer-links"><a href="#privacy"
                                                                                                                              onClick={(e) => {
                                                                                                                                  e.preventDefault();
                                                                                                                                  notify('Privacy center coming soon');
@@ -390,7 +390,7 @@ function NavItem({icon, label, active, count, onClick}: {
 function LoginScreen({onSubmit, busy, error}: { onSubmit: (event: FormEvent<HTMLFormElement>) => void; busy: boolean; error: string }) {
     return <main className="login-shell">
         <div className="login-brand"><span className="brand-mark"><HeartPulse size={22}/></span><span
-            className="brand-name">doctor<span>care</span></span><span className="brand-tag">ADMIN</span></div>
+            className="brand-name">doctor<span>tracker</span></span><span className="brand-tag">ADMIN</span></div>
         <section className="login-card"><span className="eyebrow"><span className="eyebrow-line"/> YOUR PRACTICE, IN GOOD HANDS</span><h1>Welcome
             back</h1><p className="login-subtitle">Sign in to your workspace to continue.</p>
             <form onSubmit={onSubmit}><label>Email address<input name="email" type="email" placeholder="you@yourclinic.com" autoComplete="username"
@@ -404,7 +404,7 @@ function LoginScreen({onSubmit, busy, error}: { onSubmit: (event: FormEvent<HTML
             </form>
             <div className="login-foot"><ShieldCheck size={15}/> Sign-in protected by your workspace session</div>
         </section>
-        <div className="login-bottom">© {new Date().getFullYear()} Doctorcare <span>·</span> <a href="#privacy">Privacy</a> <span>·</span> <a
+        <div className="login-bottom">© {new Date().getFullYear()} DoctorTracker <span>·</span> <a href="#privacy">Privacy</a> <span>·</span> <a
             href="#support">Support</a></div>
         <div className="login-art login-art-one"/>
         <div className="login-art login-art-two"/>
@@ -880,7 +880,7 @@ function Modal({title, onClose, children}: { title: string; onClose: () => void;
     }}>
         <section ref={dialogRef} className="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabIndex={-1}>
             <header className="modal-heading">
-                <div><span className="modal-kicker">DOCTORCARE DIRECTORY</span><h2 id="dialog-title">{title}</h2></div>
+                <div><span className="modal-kicker">DOCTORTRACKER DIRECTORY</span><h2 id="dialog-title">{title}</h2></div>
                 <button type="button" className="icon-button modal-close" onClick={onClose} aria-label="Close dialog"><X size={19}/></button>
             </header>
             {children}</section>
