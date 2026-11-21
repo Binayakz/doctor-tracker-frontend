@@ -46,7 +46,15 @@ Browser (Next.js) ── JSON + credentials ──> Express API ── Mongoose 
 
 ## Visual evidence
 
-Run the app in preview mode (`NEXT_PUBLIC_DEMO_MODE=true`) to view the populated dashboard and directories on desktop or mobile. The required desktop and mobile screenshots have not yet been added to this repository; capture them from the preview and place them in `screenshots/` before submission.
+The screenshots below were captured from the deployed application with the synthetic demo dataset (4 doctors and 9 patients).
+
+### Desktop dashboard
+
+![Doctor Tracker dashboard on desktop](screenshots/desktop-dashboard.png)
+
+### Mobile dashboard
+
+![Doctor Tracker dashboard on a mobile viewport](screenshots/mobile-dashboard.png)
 
 ## Deployment
 
